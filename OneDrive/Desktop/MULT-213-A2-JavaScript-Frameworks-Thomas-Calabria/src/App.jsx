@@ -4,10 +4,17 @@ import viteLogo from '/vite.svg';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import reactLogo from './assets/react.svg';
+import { TodoList } from './TodoList';
 
 function App() {
   // Define the TODO models
   const [todos, setTodos] = useState([]);
+
+    const assignmentTodos = [
+    { id: 1, text: 'Complete React assignment', completed: false },
+    { id: 2, text: 'Study for math test', completed: false },
+    { id: 3, text: 'Do laundry', completed: true },
+  ];
 
   // todos is going to be an empty list []
   // If I want to change todos, I need to use the setTodos() callback function
@@ -37,6 +44,7 @@ function App() {
     const newTodo = {
       name: titleField
     };
+
 
     // We need to make a new list, otherwise React will not update
 
@@ -79,6 +87,7 @@ function App() {
           <ul className="todo-list" id="todo-list">
             {listContent}
           </ul>
+          <TodoList todos={assignmentTodos} />
         </section>
       </main>
 
