@@ -5,6 +5,7 @@ import { Header } from './Header';
 import { Footer } from './Footer';
 import reactLogo from './assets/react.svg';
 import { TodoList } from './TodoList';
+import { Card } from './Card';
 
 function App() {
   // Define the TODO models
@@ -104,11 +105,14 @@ function App() {
           <img src={reactLogo} className="logo react" alt="React logo" />
         </a>
         </section>
+        <Card title="Card 1" subtitle="Card 1 Subtitle" content="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." image ="https://placehold.co/600x400"
+/>
+
       </main>
 
       <Footer message="Contact us at vanadiumsupport@vanadium.com" />
     </>
-  )
+  );
 }
 
 export default App
